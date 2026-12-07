@@ -6,6 +6,11 @@ public class Shot_Controller : MonoBehaviour
     public bool Can_Be_Destroyed = false;
     public float Move_Speed = 500f;
     public float Move_Speed_Delay = .05f;
+    public AudioSource Main_Audio_Source;
+    public AudioClip Hit_Enemy;
+
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -45,7 +50,12 @@ public class Shot_Controller : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(collision.gameObject.CompareTag("enemy1") || collision.gameObject.CompareTag("enemy2") || collision.gameObject.CompareTag("enemy3"))
-        Destroy(gameObject);
+        if (collision.gameObject.CompareTag("enemy1") || collision.gameObject.CompareTag("enemy2") || collision.gameObject.CompareTag("enemy3"))
+        {
+            Main_Audio_Source = GameObject.Find("Audio Source").GetComponent<AudioSource>();
+            Main_Audio_Source.clip = Hit_Enemy;
+            Main_Audio_Source.Play();
+            Destroy(gameObject);
+        }
     }
 }

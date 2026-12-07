@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -4587565801655027007}
   - component: {fileID: -3793126105829743058}
   - component: {fileID: 4365187596364721455}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Enemy
   m_TagString: enemy2
   m_Icon: {fileID: 0}
@@ -183,4 +183,7 @@ MonoBehaviour:
   Move_Speed: 0.5
   Health: 99
   Soul_Furnace: {fileID: 0}
+  Death_Sound: {fileID: 8300000, guid: 21bb60c08bfa76a45af676de7a3780aa, type: 3}
+  Damage_Furnace: {fileID: 8300000, guid: 21bb60c08bfa76a45af676de7a3780aa, type: 3}
+  Main_Audio_Source: {fileID: 0}
   Soul_Counter: {fileID: 0}

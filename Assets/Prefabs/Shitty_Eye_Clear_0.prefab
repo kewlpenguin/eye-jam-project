@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 8
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7724601833789197522, guid: d7b8bb12a935e1944a8a16c91ffcff78, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -106,7 +106,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Eye_Controller
   Shot: {fileID: 6533964500651989449, guid: 486b94e41da58774880ddbed73874cc9, type: 3}
-  Lazer: {fileID: 0}
+  Blink: {fileID: 8300000, guid: c47ce3bde719984459cd1155dd2b25d0, type: 3}
+  Upgrade: {fileID: 8300000, guid: f4ec955e328463341a48187392151942, type: 3}
+  Blink_Super: {fileID: 8300000, guid: c80fa568adcf66f45b243adbf870b2b6, type: 3}
+  Main_Audio_Source: {fileID: 0}
   Eye_Cooldown: 5
   Level: 1
   State_Cooldown: {fileID: -910594834029390743, guid: a50e36c6e28dc344999f2382876b452f, type: 3}

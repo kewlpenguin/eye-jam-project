@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -4587565801655027007}
   - component: {fileID: -3793126105829743058}
   - component: {fileID: 4365187596364721455}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Enemy_Tough
   m_TagString: enemy3
   m_Icon: {fileID: 0}
@@ -128,7 +128,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.011425495, y: 0.051414847}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -138,7 +138,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.6284034, y: 1.1713827}
   m_EdgeRadius: 0
 --- !u!50 &-3793126105829743058
 Rigidbody2D:
@@ -182,5 +182,9 @@ MonoBehaviour:
   Move_Direction: 
   Move_Speed: 0.5
   Health: 99
+  Soul_Drops: 0
   Soul_Furnace: {fileID: 0}
+  Death_Sound: {fileID: 8300000, guid: 21bb60c08bfa76a45af676de7a3780aa, type: 3}
+  Damage_Furnace: {fileID: 8300000, guid: 21bb60c08bfa76a45af676de7a3780aa, type: 3}
+  Main_Audio_Source: {fileID: 0}
   Soul_Counter: {fileID: 0}

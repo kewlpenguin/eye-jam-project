@@ -145,6 +145,8 @@ MonoBehaviour:
   Can_Be_Destroyed: 0
   Move_Speed: 0.05
   Move_Speed_Delay: 0.05
+  Main_Audio_Source: {fileID: 0}
+  Hit_Enemy: {fileID: 8300000, guid: 5cbd6c97747e4174cb2e5ae6013ce9a8, type: 3}
 --- !u!50 &2405051906436201359
 Rigidbody2D:
   serializedVersion: 5
